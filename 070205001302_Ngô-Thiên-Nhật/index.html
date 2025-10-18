@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nhật Profile</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Ngô Thiên Nhật
+                <br> Mã sinh viên: 070205001302
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-image">
+            <img src="Images/Nhat1.jpg" alt="Avatar Nhat">
+        </div>
+        <div class="hero-content">
+            <h1>Hi, I'm Nhật</h1>
+            <p>A student majoring in Information Technology studying at the University of Transport and Communications, and this is my website.</p>
+            <button class="contact-btn" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">Contact Me</button>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <p>A third-year student majoring in Information Technology. My interests include software technology programming and web design.</p>
+        </div>
+
+        <h3 class="section-title" style="font-size: 2rem; margin-top: 3rem;">Skills</h3>
+
+        <div class="skills">
+            <div class="skill-card">
+                <h3><i class="fas fa-code"></i> Programming</h3>
+                <p>HTML, CSS, JavaScript, Python basics, C++</p>
+            </div>
+            <div class="skill-card">
+                <h3><i class="fas fa-palette"></i> Design</h3>
+                <p>UI/UX concepts, Color theory, Canvas</p>
+            </div>
+            <div class="skill-card">
+                <h3><i class="fas fa-laptop-code"></i> Web Development</h3>
+                <p>Responsive design, Basic animations</p>
+            </div>
+            <div class="skill-card">
+                <h3><i class="fas fa-lightbulb"></i> Problem Solving</h3>
+                <p>Deep thinking, Creative solutions</p>
+            </div>
+            <div class="skill-card">
+                <h3><i class="fas fa-users"></i> Soft Skills</h3>
+                <p>Teamwork, Communication, Leadership, Presentation</p>
+            </div>
+        </div>
+
+        <h3 class="section-title" style="font-size: 2rem; margin-top: 3rem;">My Website Creation Process</h3>
+        <div class="video-section">
+            <div class="video-container">
+                <video controls>
+                    <source src="Images/Vid_fn.mp4" type="video/mp4" width="200" height="200">
+                    Your browser does not support the video tag.
+                </video>
+            </div>
+        </div>
+
+        <h3 class="section-title" style="font-size: 2rem; margin-top: 3rem;">Timeline</h3>
+        <div class="timeline">
+            <div class="timeline-item">
+                <span class="year">2025 - Present</span>
+                <h3>Current Studies</h3>
+                <p>Began learning HTML, CSS, and JavaScript basics</p>
+            </div>
+            <div class="timeline-item">
+                <span class="year">2024</span>
+                <h3>Started Coding Journey</h3>
+                <p>Working on many projects in software technology and network programming</p>
+            </div>
+            <div class="timeline-item">
+                <span class="year">2023</span>
+                <h3>Start Entering University</h3>
+                <p>Introduction to programming and getting acquainted</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-globe"></i>
+                </div>
+                <div class="project-info">
+                    <h3>My Profile Website</h3>
+                    <p>A personal website showcasing my work and skills with modern design</p>
+                </div>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-calculator"></i>
+                </div>
+               <a href="caculator.html" style="text-decoration: none;" style= "text-decoration : none;" target="_blank"> <div class="project-info">
+                    <h3>Calculator App</h3>
+                    <p>Simple calculator built with HTML, CSS, and JavaScript</p>
+                </div></a>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+               <a href="https://github.com/NhatQuenTen/Mini-Game" style="text-decoration: none;" target="_blank"> <div class="project-info" >
+                    <h3>Mini Game</h3>
+                    <p>Interactive browser-based game using basic Python</p>
+                </div></a>
+            </div>
+            <div class="project-card">
+                <div class="project-image">
+                    <i class="fas fa-tasks"></i>
+                </div>
+                <a href="https://github.com/NhatQuenTen/LapTrinhMang-UTH/tree/master/Nh%C3%B3m%2001%20-%20L%E1%BA%ADpTr%C3%ACnh%E1%BB%A8ngD%E1%BB%A5ngChat" style="text-decoration: none;" target="_blank"> <div class="project-info">
+                    <h3>Chat Application</h3>
+                    <p>Real-time chat application with user authentication</p>
+                </div></a>
+            </div>
+            
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="social-links">
+                <a href="https://web.facebook.com/moonciu15" class="social-icon" target="_blank">
+                    <i class="fab fa-facebook"></i>
+                    <span>Facebook</span>
+                </a>
+                <a href="https://www.tiktok.com/@nhat_deptraivcl" class="social-icon" target="_blank">
+                    <i class="fab fa-tiktok"></i>
+                    <span>TikTok</span>
+                </a>
+                <a href="https://github.com/NhatQuenTen" class="social-icon" target="_blank">
+                    <i class="fab fa-github"></i>
+                    <span>GitHub</span>
+                </a>
+                <a href="https://www.linkedin.com/in/nhatnt3005/" class="social-icon" target="_blank">
+                    <i class="fab fa-linkedin"></i>
+                    <span>LinkedIn</span>
+                </a>
+                <a href="https://www.youtube.com/@15-a4-nhat3" class="social-icon" target="_blank">
+                    <i class="fab fa-youtube"></i>
+                    <span>YouTube</span>
+                </a>
+            </div>
+
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Nhat Little Dolia. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        function handleSubmit(e) {
+            e.preventDefault();
+            alert('Thank you for your message! I will get back to you soon.');
+            e.target.reset();
+        }
+    </script>
+    <button id="backToTop" title="Lên đầu trang">⬆</button>
+<script>
+  // Khi cuộn xuống 200px thì hiện nút
+  window.onscroll = function() {
+    const btn = document.getElementById("backToTop");
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      btn.style.display = "block";
+    } else {
+      btn.style.display = "none";
+    }
+  };
+
+  // Khi click nút thì cuộn lên đầu
+  document.getElementById("backToTop").onclick = function() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+</script>
+
+</body>
+</html>

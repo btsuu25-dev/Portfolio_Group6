@@ -1,0 +1,600 @@
+html {
+  scroll-behavior: smooth;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.intro-Background {
+  background-color: rgba(0, 0, 0, 0.753);
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-attachment: fixed;
+  margin: 0;
+  height: 100vh;
+  padding-top: 12vh;
+  
+}
+
+/* MENU */
+.Menu .intro {
+  border: none;
+  margin-right: 12vw;        
+  font-family: Cambria;
+  font-size: 2.5vh;         
+  font-weight: bold;
+  box-shadow: none;
+  color: white;
+  cursor: pointer;
+}
+
+.Menu .intro:hover {
+  color: rgb(99, 200, 231);
+}
+
+.Menu {   
+  position: fixed;          
+  top: 0;                   
+  left: 0;
+  width: 100%;              
+  z-index: 1000;   
+
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  color: whitesmoke;
+  margin-top: 2vh;
+  padding: 2vh;
+  gap: 1vw;
+  border-radius: 1vw;
+  box-shadow:none;
+  
+}
+.Menu a{
+  text-decoration: none;
+  color: inherit;
+}
+
+li:not(.intro) {
+  padding: 1vh 2vw;
+  cursor: pointer;
+  margin-left: 5vw;
+  font-size: 2vh;
+}
+
+.Menu li {
+  padding: 0.5vh 1vw;
+  width: fit-content;
+  border: 0.2vh solid rgb(122, 119, 133);
+  border-radius: 0.5vw;
+  display: inline-block;
+  transform: scale(1.5, 1);
+  filter: drop-shadow(1px 1px 20px rgb(199, 199, 211));
+  transform-origin: left center;
+  transition: all 0.3s ease;
+  
+}
+
+.Menu li:not(.intro):hover {
+  background-color: rgba(11, 129, 119, 0);
+  border-color: rgb(0, 0, 0);
+  transform: scale(1.7,1);
+  
+}
+
+/* ẢNH ĐẠI DIỆN */
+img {
+  width: 25vw;            
+  height: 25vw;             
+  border-radius: 50%;
+  object-fit: cover;
+  float: right;
+  margin-right: 10vw;
+  margin-top: 15vh;
+  margin-bottom: 5vh;
+  border: 0.4vh solid white;
+  box-shadow: 0 0 2vw rgba(19, 20, 20, 0.7);
+  transition: all 0.3s ease;
+  filter: drop-shadow(1px 1px 20px rgb(199, 199, 211));
+}
+
+img:hover {
+  border-color: rgb(15, 75, 75);
+  transform: scale(1.1);
+}
+
+/* PHẦN VĂN BẢN */
+.p1 {
+  text-align: left;
+  font-size: 4vh;
+  color:  rgba(255, 255, 255, 0.733);
+  margin-left: 10vw;
+  margin-top: 20vh;
+  width: 40vw;
+}
+
+.p2{
+  margin-top: 0.4vh;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 6vh;
+  color:  white;
+  margin-left: 10vw;
+  width: 40vw;
+  font-weight: bold;
+}
+
+.p3{
+  margin-top: 1vh;
+  line-height: 5.5vh;
+  margin-left: 10vw;
+  font-size: 4vh;
+  color: white;
+  width: 60vw;
+}
+button{
+  padding: 1.3vh 1.5vw;
+  border: 1px solid  rgb(74, 147, 150);
+  border-radius: 30px;
+  font-size: 20px;
+  text-shadow: none;
+  background: rgb(74, 147, 150);
+  color: black;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: transparent;
+  margin-left: 20vw;
+  margin-top: 5vh;
+  filter: drop-shadow(1px 1px 20px rgb(208, 208, 231));
+  
+}
+button a{
+  text-decoration: none;
+  color: inherit;
+}
+button:hover{
+  transition: transform 0.5s ease;
+  transform: scale(1.1);
+}
+
+/* Back ground cho about*/
+
+.about-Background{
+  background-color: rgba(0, 0, 0, 0.666);
+  height: 100vh;
+  color: white;
+  
+}
+.about-Background .h1{
+  font-size: 50px;
+  font-weight: bold;
+  color: aqua;
+  padding-top: 15vh;
+  padding-left: 15vw;
+}
+
+.about-Background p{
+  font-size: 26px;
+  line-height: 1.6;
+  width: 980px;
+  margin-left: 4vw;
+  margin-top: 4vh;
+}
+.about-Background img{
+  width: 20vw;
+  height: 30vh;
+  object-fit: cover;
+}
+
+/* background cho My hobby*/
+.my-Hobby{
+height: 100vh;
+background-color: rgba(0, 0, 0, 0.753);
+}
+.my-Hobby h1{
+   font-size: 50px;
+  font-weight: bold;
+  color: aqua;
+  padding-top: 15vh;
+  text-align: center;
+}
+.box-hobby1{
+  margin-top: 10vh;
+  margin-left: 3vw;
+  text-align: center;
+  width: 20vw;
+  height: 40vh;
+  border-radius: 20px;
+  background: linear-gradient(230deg, rgba(0, 0, 0, 0.753),rgba(48, 45, 45, 0.4));
+  box-shadow: -5px 5px 10px rgb(172, 172, 212), 5px -5px 10px black;
+ ;
+
+}
+
+.box-hobby1:hover{
+  transform: scale(1.1);
+  transition: all 0.5s ease;
+}
+.box-hobby1 h3{
+  font-size: 30px;
+  font-weight: bold;
+  padding-top: 3vh; 
+  color: rgb(23, 133, 133);
+}
+.box-hobby1 p{
+  padding-top: 1vh;
+  font-size: 21px;
+  line-height: 3vh;
+  margin-left: 10px;
+  color: white;
+}
+/* class box-hobby2*/
+.box-hobby2{
+  margin-top:-40.55vh;
+  margin-left: 27vw;
+  text-align: center;
+  width: 20vw;
+  height: 40vh;
+  border-radius: 20px;
+  background: linear-gradient(230deg,rgba(48, 45, 45, 0.4), rgba(0, 0, 0, 0.753) );
+  box-shadow: 5px -5px 10px rgb(172, 172, 212), -5px 5px 10px black;
+}
+.box-hobby2:hover{
+  transform: scale(1.1);
+  transition: all 0.5s ease;
+}
+.box-hobby2 h3{
+  font-size: 30px;
+  font-weight: bold;
+  padding-top: 3vh; 
+  color: rgb(23, 133, 133);
+}
+.box-hobby2 p{
+  padding-top: 3.5vh;
+  font-size: 21px;
+   line-height: 3vh;
+  margin-left: 10px;
+  color: white;
+}
+/* box-hobby3*/
+.box-hobby3{
+   margin-top:-40.55vh;
+  margin-left:51vw;
+  text-align: center;
+  width: 20vw;
+  height: 40vh;
+  border-radius: 20px;
+ background: linear-gradient(230deg, rgba(0, 0, 0, 0.753),rgba(48, 45, 45, 0.4));
+  box-shadow: -5px 5px 10px rgb(172, 172, 212), 5px -5px 10px black;
+}
+.box-hobby3:hover{
+  transform: scale(1.1);
+  transition: all 0.5s ease;
+}
+.box-hobby3 h3{
+   font-size: 30px;
+  font-weight: bold;
+  padding-top: 3vh; 
+  color: rgb(23, 133, 133);
+}
+.box-hobby3 p {
+  padding-top: 3.5vh;
+  font-size: 21px;
+   line-height: 3vh;
+  margin-left: 10px;
+  color: white;
+}
+/* box-hobby4*/
+.box-hobby4{
+   margin-top:-40.55vh;
+  margin-left:75vw;
+  text-align: center;
+  width: 20vw;
+  height: 40vh;
+  border-radius: 20px;
+  background: linear-gradient(230deg,rgba(48, 45, 45, 0.4), rgba(0, 0, 0, 0.753) );
+  box-shadow: 5px -5px 10px rgb(172, 172, 212), -5px 5px 10px black;
+}
+.box-hobby4:hover{
+  transform: scale(1.1);
+  transition: all 0.5s ease;
+}
+.box-hobby4 h3{
+  padding-top: 3vh;
+  color: rgb(23, 133, 133);
+  font-size:30px ;
+  font-weight: bold;
+}
+.box-hobby4 p {
+  padding-top: 3.5vh;
+  font-size: 21px;
+  line-height: 3vh;
+  margin-left: 10px;
+  color: white;
+}
+/* Background SKILL*/
+.skill{
+  height: 100vh;
+   background-color: rgba(0, 0, 0, 0.666);
+}
+.skill h1{
+   font-size: 50px;
+  font-weight: bold;
+  color: aqua;
+  padding-top: 15vh;
+  text-align: center;
+}
+/* tạo hình tròn*/
+.skill .h3{
+  margin-top: 3vh;
+  margin-bottom: 6vh;
+  margin-left: 16vw;
+  font-size: 35px;
+  color: white;
+  font-weight: bold;
+  filter: drop-shadow(1px 1px 20px rgb(199, 199, 211));
+}
+.circle1 { width: 120px; 
+  height: 120px; 
+  border-radius: 50%; 
+  background: conic-gradient( 
+    #00ffff 0% 90%, 
+     rgb(75, 73, 73) 60% 100%); 
+     display: flex; 
+     align-items: center; 
+     justify-content: center; 
+     position: relative; 
+     margin-left: 5vw; 
+     margin-top: 5vh; } 
+     
+.circle1::before { 
+      content: attr(data-percent);
+      position: absolute; 
+      width: 85%; 
+      height: 85%; 
+      background: rgb(75, 73, 73); 
+      border-radius: 50%; 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      font-weight: bold; 
+      font-size: 20px; 
+      color: white;
+     }
+.teamwork{
+  margin-left: 5.3vw;
+  margin-top: 2.5vh;
+  font-size: 25px;
+  color: white;
+  font-weight: bold;
+}
+.circle2{
+  width: 120px; 
+  height: 120px; 
+  border-radius: 50%; 
+  background: conic-gradient( 
+    #00ffff 0% 60%, 
+     rgb(75, 73, 73) 55% 100%); 
+     display: flex; 
+     align-items: center; 
+     justify-content: center; 
+     position: relative; 
+     margin-left: 27.5vw; 
+     margin-top: -17.5vh; } 
+    
+.circle2::before { 
+      content: attr(data-percent);
+      position: absolute; 
+      width: 85%; 
+      height: 85%; 
+      background: rgb(75, 73, 73); 
+      border-radius: 50%; 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      font-weight: bold; 
+      font-size: 20px; 
+      color: white;
+     }
+.presentation{
+  margin-left: 25.6vw;
+  margin-top: 2.5vh;
+  font-size: 25px;
+  color: white;
+  font-weight: bold;
+}
+.circle3{
+  width: 120px; 
+  height: 120px; 
+  border-radius: 50%; 
+  background: conic-gradient( 
+    #00ffff 0% 75%, 
+     rgb(75, 73, 73) 40% 100% ); 
+     display: flex; 
+     align-items: center; 
+     justify-content: center; 
+     position: relative; 
+     margin-left: 5vw; 
+     margin-top: 10vh; } 
+     
+.circle3::before { 
+      content: attr(data-percent);
+      position: absolute; 
+      width: 85%; 
+      height: 85%; 
+      background: rgb(75, 73, 73); 
+      border-radius: 50%; 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      font-weight: bold; 
+      font-size: 20px; 
+      color: white;
+     }
+.communication{
+  margin-left: 2.5vw;
+  margin-top: 2.5vh;
+  font-size: 25px;
+  color: white;
+  font-weight: bold;
+}
+.circle4{
+  width: 120px; 
+  height: 120px; 
+  border-radius: 50%; 
+  background: conic-gradient( 
+    #00ffff 0% 75%, 
+     rgb(75, 73, 73) 40% 100% ); 
+     display: flex; 
+     align-items: center; 
+     justify-content: center; 
+     position: relative; 
+     margin-left: 27.5vw; 
+     margin-top: -17.5vh; } 
+     
+.circle4::before { 
+      content: attr(data-percent);
+      position: absolute; 
+      width: 85%; 
+      height: 85%; 
+      background: rgb(75, 73, 73); 
+      border-radius: 50%; 
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      font-weight: bold; 
+      font-size: 20px; 
+      color: white;
+     }
+.time-manager{
+  margin-left: 23.5vw;
+  margin-top: 2.2vh;
+  font-size: 25px;
+  color: white;
+  font-weight: bold;
+}
+/* Tạo khung cho thanh ngang*/
+.background-thanh-ngang{
+    width: 25vw;
+    height: 1.9vh;
+    background-color: rgb(58, 58, 58);
+    border-radius: 10px;
+    overflow: hidden;
+    margin-left: 62vw;
+    margin-bottom: 10vh
+}
+.thanh-ngang1{
+    width: 60%;
+    height: 100%;
+    background-color: rgb(75, 233, 233);
+    color: rgb(43, 38, 38);
+    text-align:center;
+    line-height: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+  }
+  .thanh-ngang2{
+    width: 55%;
+    height: 100%;
+    background-color:rgb(75, 233, 233);
+    color: rgb(43, 38, 38);
+    text-align:center;
+    line-height: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+  }
+  .thanh-ngang3{
+    width: 40%;
+    height: 100%;
+    background-color: rgb(75, 233, 233);
+    color: rgb(43, 38, 38);
+    text-align:center;
+    line-height: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+  }
+  .thanh-ngang4{
+    width: 40%;
+    height: 100%;
+    background-color: rgb(75, 233, 233);
+    color: rgb(43, 38, 38);
+    text-align:center;
+    line-height: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+  }
+  .thanh-ngang5{
+    width: 30%;
+    height: 100%;
+    background-color: rgb(75, 233, 233);
+    color: rgb(43, 38, 38);
+    text-align:center;
+    line-height: 15px;
+    font-weight: bold;
+    border-radius: 5px;
+  }
+.skill .h4{
+  margin-left:66vw;
+  margin-top: -55.5vh;
+  margin-bottom: 7vh;
+  font-size: 35px;
+  color: white;
+  font-weight: bold;
+  filter: drop-shadow(1px 1px 20px rgb(199, 199, 211));
+  }
+
+/*Contact*/
+.contact{
+  position: relative;
+  height: 100vh;
+  background-color: rgba(0, 0, 0, 0.753);
+}
+.contact h1{
+   font-size: 50px;
+  font-weight: bold;
+  color: aqua;
+  padding-top: 30vh;
+  text-align: center;
+}
+
+.icon li{
+  border: 2px solid white;
+  display:inline-block;
+  gap: 2vw;
+  border-radius: 10px;
+  border-color: white;
+  padding: 1vh 1vw;
+  width: fit-content;
+  position: relative;
+  top: 10vh;
+  left: 16vw;
+  font-size: 25px;
+  box-shadow: 
+  -10px 8px 3px;
+  filter: drop-shadow(1px 1px 20px rgb(199, 199, 211));
+}
+.icon li:hover{
+  transform: scale(1.1);
+  transition: all 0.5s ease;
+}
+.icon a{
+  text-decoration: none;
+  color: inherit;
+}
+.icon i{
+  margin-right: 0.5vw;}
+
+.footer{
+text-align: center;
+  color: white;
+  padding: 2vh;
+  background-color: rgb(49, 48, 48);
+  font-size: 15px;
+  position: relative; 
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  margin-top: 50vh; 
+}

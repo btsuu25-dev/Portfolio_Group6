@@ -1,0 +1,63 @@
+@import "./reset.css";
+@import "./responsive.css";
+@import "./section/header.css";
+@import "./section/hero.css";
+@import "./section/about.css";
+@import "./section/projects.css";
+@import "./section/skills.css";
+@import "./section/footer.css";
+@import "./section/contact.css";
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&family=Overpass+Mono:wght@300..700&family=Space+Grotesk:wght@300..700&family=Yeseva+One&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    scroll-behavior: smooth;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    letter-spacing: 0.025rem;
+}
+
+body {
+    background-color: #111827;
+}
+
+a {
+    text-decoration: none;
+}
+
+section {
+    margin-top: 120px;
+    margin-bottom: 120px;
+}
+
+.container {
+    margin: 0 auto;
+    max-width: 1536px;
+    padding: 0 2rem;
+}
+
+.different__container {
+    background-color: #242A38;
+    border-radius: 20px;
+}
+
+.section__header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    font-size: 2.5rem;
+    font-weight: 800;
+}
+
+.text-gradient {
+    background: linear-gradient(90deg, #3b82f6, #a855f7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
